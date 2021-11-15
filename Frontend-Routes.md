@@ -4,14 +4,6 @@ User-Facing Routes
 # <code>/</code>
 This page will display the splash page with buttons to login/signup.
 
-# <code>/home</code>
-***
-This page will display a feed of check-ins which includes the distillery visited as well as a drink rating.
-
-# <code>/distilleries</code>
-*** 
-This page will display a list of all local distilleries.
-
 # <code>/Home</code>
 ***
 This page will display all the restaurants available to choose from.
