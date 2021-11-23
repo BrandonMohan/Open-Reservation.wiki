@@ -14,6 +14,3 @@ This page will display a specific restaurant's information.
 
 
 
-# <code>/user/:id</code>
-***
-This page will display a user's profile page including a list of all their existing reservations and previous reviews
