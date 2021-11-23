@@ -12,9 +12,7 @@ This page will display all the restaurants available to choose from.
 ***
 This page will display a specific restaurant's information.
 
-# <code>/restaurant/:id/reservations</code>
-***
-This page will display a modal to add a reservation and available times to choose from
+
 
 # <code>/user/:id</code>
 ***
