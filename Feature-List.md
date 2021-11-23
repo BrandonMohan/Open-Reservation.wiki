@@ -12,16 +12,18 @@ Welcome to the Open-Reservation wiki!
 * Logged in users can add a restaurant to the site.
 * Logged in users can edit and delete an existing restaurant that they created.
 
-# 4. Adding a reservation
-* Logged in users can add a reservation to a restaurant.
-* Logged in users can edit and delete an existing reservation.
+# 4. AWS
+* Logged in users can add a local image to their created restaurant using AWS
 
-# 5. Reviews/Ratings
+# 5. Search
+* Logged in users can search for a specific restaurant and be redirected on click.
+
+# 6. Reviews/Ratings
 * Logged in users can leave a review and a rating for a restaurant
 * Logged in users can edit and delete their review
 
 
-# 6. Production README
+# 7. Production README
 * Brief explanation of what the app is and does.
 * Link to live site
 * Link to Wiki docs
