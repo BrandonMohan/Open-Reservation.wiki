@@ -34,18 +34,12 @@ I can log out of my account and be redirected to the splash page.
 
 ## Restaurants
 As a logged in user, I want to be able to view a list of all the available restaurants and select them to see more detail.
-* When I am on a restaurant's page I want to be able to add a reservation at a specific date and time.
-** So that I can reserve a time slot to visit the restaurant and have a table reserved for me.
+* When I am on a restaurant's page I want to be able see their address and other important information.
 
 ## Reveiws
 As a logged in user, I want to be able to leave review for a restaurant
 * When I am on a restaurants page I want to be able to view existing reviews and create a review of my own
 ** So I can leave feedback on my visit including a rating.
-
-As a logged in user I want to be able to view all of the checkins/reviews I have created.
-* When I'm on my profile page:
-I can view every review I have made.
-  * So that I can recall each restaurant I have visited and review I have made.
 
 As a logged in user I want to be able to update and delete a review.
 * When I'm on my profile page:
