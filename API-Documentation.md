@@ -7,20 +7,17 @@ A logged in user can Create, Update, and Delete a restaurant.
 * <code>PUT /restaurants/:id</code>
 * <code>DELETE /restaurants/:id</code>
 
-## Reservations
-A logged in user can Create, Update, and Delete a reservation.
-* <code>POST /restaurants/:id/reservations</code>
-* <code>PUT /restaurants/:id/reservations/:id</code>
-* <code>DELETE /restaurants/:id/reservations/:id</code>
-
 ## Reviews
 A logged in user can Create, Update, and Delete a review
 * <code>POST /restaurants/:id/reviews</code>
 * <code>PUT /restaurants/:id/reviews/:id</code>
 * <code>DELETE /restaurants/:id/reviews/:id</code>
 
-## User Profile
-A logged in user can Create, Update, and Delete a profile page.
-* <code>POST /users</code>
-* <code>PUT /users/:id</code>
-* <code>DELETE /users/:id</code>
+## AWS
+A logged in user can add a image as a logo to a restaurant when creating.
+* <code>POST /restaurants</code>
+
+## Search 
+A logged in user can search for a specific restaurant and select it to be directed to its individual page.
+* <code> PUT /restaurants/search/all</code>
+
